@@ -1,8 +1,8 @@
 class LfsDal < Formula
   desc "Custom transfer agent for Git LFS powered by OpenDAL"
   homepage "https://github.com/regen100/lfs-dal"
-  url "https://github.com/regen100/lfs-dal/archive/refs/tags/v0.1.4.tar.gz"
-  sha256 "796b535ee8c04d80bc03e0e10c9c1827a2aab2917cb5c26c642e92bea7ee3a13"
+  url "https://github.com/regen100/lfs-dal/archive/refs/tags/v0.1.5.tar.gz"
+  sha256 "cb2d05fe257f7977e3f57da18bd696ea1b08eedf75ec0d004ede563266038757"
   license "MIT"
   head "https://github.com/regen100/lfs-dal.git", branch: "main"
 
